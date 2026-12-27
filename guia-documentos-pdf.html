@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leer y organizar documentos PDF | Emily De La Cruz Espinosa - Guía de Trámites Digitales</title>
+<meta name="description" content="Reconoce los datos principales de un documento, busca una palabra dentro del archivo y ponle un nombre que después puedas encontrar.">
+<meta name="author" content="Emily De La Cruz Espinosa">
+<meta name="theme-color" content="#00244d">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Leer y organizar documentos PDF | Emily De La Cruz Espinosa - Guía de Trámites Digitales">
+<meta property="og:description" content="Reconoce los datos principales de un documento, busca una palabra dentro del archivo y ponle un nombre que después puedas encontrar.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<canvas id="fondo" aria-hidden="true"></canvas>
+<div class="barra" aria-hidden="true"></div>
+
+<header class="cab">
+  <div class="caja">
+    <a class="marca" href="index.html"><svg viewBox="0 0 48 44" aria-hidden="true"><path d="M12 2h20l6 6v20H12z" fill="#fff" stroke="#d42a24" stroke-width="2.5"/><path d="M17 10h12M17 15h16" stroke="#00803a" stroke-width="2.5" stroke-linecap="round"/><path d="M2 18q0-3 3-3h11l5 5h22q3 0 3 3v16q0 3-3 3H5q-3 0-3-3z" fill="#00244d"/><path d="M16 31l5 5l10-11" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Emily De La Cruz Espinosa</b><small>Guía de Trámites Digitales</small></span></a>
+    <button class="menu" type="button" aria-label="Menú" aria-expanded="false" aria-controls="nav"><span></span></button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="index.html">Inicio</a>
+      <a href="guias.html" aria-current="page">Guías</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="intro"><div class="caja doble">
+  <div><div class="migas"><a href="guias.html">Volver a las guías</a></div><h1 data-pal>Leer y organizar <span class="r">documentos</span> <span class="v">PDF</span></h1><p data-ver>Reconoce los datos principales de un documento, busca una palabra dentro del archivo y ponle un nombre que después puedas encontrar.</p></div>
+  <div data-ver><div class="escena"><svg viewBox="0 0 800 600" role="img" aria-label="Hojas digitales con una lupa que resalta un dato"><rect width="800" height="600" fill="#fff0f2"/><g class="fl d"><g transform="translate(150 120) rotate(-7 135 180)"><path d="M10 0H210.6L270 59.4V350Q270 360 260 360H10Q0 360 0 350V10Q0 0 10 0Z" fill="#fff" stroke="#00244d" stroke-width="5"/><path d="M210.6 0V59.4H270Z" fill="#00244d"/><rect x="40.5" y="46.800000000000004" width="97.2" height="36" rx="5" fill="#00244d"/><path d="M40.5 129.6H229.5" stroke="#00244d" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M40.5 180H229.5" stroke="#00244d" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M40.5 230.4H229.5" stroke="#00244d" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M40.5 280.8H135" stroke="#00244d" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/></g></g><g class="fl "><g transform="translate(330 95) rotate(4 145 195)"><path d="M10 0H226.2L290 63.8V380Q290 390 280 390H10Q0 390 0 380V10Q0 0 10 0Z" fill="#fff" stroke="#d42a24" stroke-width="5"/><path d="M226.2 0V63.8H290Z" fill="#d42a24"/><rect x="43.5" y="50.7" width="104.39999999999999" height="39" rx="5" fill="#d42a24"/><path d="M43.5 140.4H246.5" stroke="#d42a24" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M43.5 195H246.5" stroke="#d42a24" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M43.5 249.6H246.5" stroke="#d42a24" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/><path d="M43.5 304.2H145" stroke="#d42a24" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/></g></g><g class="fl t"><circle cx="520" cy="370" r="92" fill="#fff" fill-opacity=".9" stroke="#00803a" stroke-width="16"/><path d="M587 437L665 515" stroke="#00803a" stroke-width="28" stroke-linecap="round"/><path d="M475 350H565M475 385H540" stroke="#d42a24" stroke-width="13" stroke-linecap="round"/></g></svg></div></div>
+</div></section>
+<section class="lectura caja">
+  <article class="prosa">
+<h2>Qué es un PDF y por qué se usa tanto</h2>
+<p>Un PDF es un archivo pensado para conservar la apariencia de una página. Los textos, las tablas y los márgenes suelen verse de forma parecida en un celular, en un computador o en una hoja impresa. Por eso muchas empresas lo usan para enviar facturas, constancias y contratos.</p>
+<p>Hay dos tipos comunes. En el primero, el texto se puede seleccionar con el dedo o con el cursor. En el segundo, la página es una foto o un escaneo, y el buscador del lector puede no reconocer las palabras.</p>
+<h2>Cómo leerlo sin perderte</h2>
+<ol>
+<li>Abre el archivo y mira cuántas páginas tiene. Ese dato suele aparecer arriba o al costado.</li>
+<li>Ubica quién lo emite, a nombre de quién está y qué fecha tiene.</li>
+<li>Busca un número que lo identifique, como el de la factura o el del contrato.</li>
+<li>Usa la opción de buscar, que en muchos lectores tiene forma de lupa, para saltar a palabras como «fecha», «total» o «vigencia».</li>
+<li>Revisa las últimas páginas. Allí suelen estar las condiciones, las firmas o los anexos.</li>
+</ol>
+<h2>Un nombre que se entienda meses después</h2>
+<p>Los archivos descargados suelen llegar con nombres como «documento(3).pdf». Cambiarlo toma un momento y ayuda a reconocerlo sin abrirlo. Una fórmula práctica es escribir primero la fecha, luego el tipo y al final el concepto.</p>
+<div class="muestra"><span>Antes: documento(3).pdf</span><span>Después: 2026-03_factura_internet.pdf</span></div>
+<p>Con el año y el mes al comienzo, los archivos quedan en orden cronológico cuando los ordenas por nombre. Usa guiones en lugar de espacios si vas a compartirlos o subirlos a un formulario.</p>
+<h2>Errores frecuentes</h2>
+<ul>
+<li><strong>Guardar varias copias del mismo archivo.</strong> Antes de descargar otra vez, revisa la carpeta de descargas.</li>
+<li><strong>Convertir un documento a foto.</strong> Una captura de pantalla pierde calidad y puede dejar páginas por fuera.</li>
+<li><strong>Subir documentos personales a convertidores desconocidos.</strong> Muchos celulares y computadores ya incluyen la opción de imprimir o guardar como PDF.</li>
+</ul>
+<h2>Lista de revisión</h2>
+<p>Marca lo que ya hiciste. La selección no se guarda al cerrar la página.</p>
+<ul class="lista"><li><label><input type="checkbox"><span>Sé quién emitió el documento y en qué fecha</span></label></li><li><label><input type="checkbox"><span>Revisé cuántas páginas tiene</span></label></li><li><label><input type="checkbox"><span>Cambié el nombre por uno descriptivo</span></label></li><li><label><input type="checkbox"><span>Lo moví de Descargas a su carpeta</span></label></li></ul>
+<p>Esta guía es informativa. Los menús pueden variar según tu dispositivo, y los requisitos de cada trámite los define la entidad o empresa responsable.</p>
+<div class="sig"><a class="btn" href="guia-comprobantes-en-la-nube.html">Siguiente: Guardar comprobantes en la nube</a></div>
+  </article>
+  <aside class="lado"><h2>Otras guías</h2><ul><li><a href="guia-comprobantes-en-la-nube.html">Guardar comprobantes en la nube</a></li><li><a href="guia-carpetas-por-mes.html">Crear carpetas por mes</a></li><li><a href="guia-formularios-web.html">Llenar formularios web</a></li><li><a href="index.html#nombra">Nombrar un archivo</a></li></ul></aside>
+</section>
+</main>
+
+<footer class="pie">
+  <div class="caja">
+    <div class="pie-g">
+      <div>
+        <h2 class="firma">Emily De La Cruz Espinosa<small>Guía de Trámites Digitales</small></h2>
+        <p>Tutoriales para organizar documentos y hacer gestiones cotidianas desde el celular o el computador.</p>
+      </div>
+      <div>
+        <h2>Información</h2>
+        <nav aria-label="Información legal"><ul>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="politica-de-privacidad.html">Política de privacidad y tratamiento de datos</a></li>
+          <li><a href="terminos-y-condiciones.html">Términos y condiciones</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul></nav>
+      </div>
+      <div>
+        <h2>Datos de contacto</h2>
+        <ul class="dat">
+          <li>Representante legal: Emily De La Cruz Espinosa</li>
+          <li>NIT: 1.001.999.971-1</li>
+          <li>Cra. 8 #69-32, Bogotá, Cundinamarca, Colombia</li>
+          <li><a href="tel:+573168609249">+57 316 860 9249</a></li>
+          <li><a href="mailto:emilyespinosa971@gmail.com">emilyespinosa971@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fin">
+      <p>Sitio educativo independiente, de consulta gratuita y sin registro. No vendemos cursos, asesorías ni trámites, no representamos a entidades públicas y no actuamos como intermediarios.</p>
+      <p>© 2026 Guía de Trámites Digitales, Emily De La Cruz Espinosa. Derechos de autor reservados.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
